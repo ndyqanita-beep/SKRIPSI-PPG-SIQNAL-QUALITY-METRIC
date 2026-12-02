@@ -39,10 +39,7 @@ Signal processing and quality evaluation include:
 ## Repository Structure
 
 - `firmware/`: ESP32-S3 source code
-- `analysis/`: Signal processing and data analysis scripts
-- `data/`: Experimental datasets
-- `results/`: Analysis outputs and visualizations
-- `docs/`: System documentation
+- `docs/`: System documentation; Signal processing and data analysis scripts, Analysis outputs and visualizations,
 
 ## Author
 
