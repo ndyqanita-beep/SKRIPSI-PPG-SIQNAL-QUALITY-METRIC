@@ -1,0 +1,16 @@
+subject_id,condition,trial,n_samples,span_s,expected_span_s,n_gaps,max_gap_ms,no_finger_samples,status
+S01,Normal,1,3000,59.98,59.98,0,0.0,0,OK
+S02,Normal,1,3000,59.98,59.98,0,0.0,0,OK
+S03,Normal,1,3000,59.98,59.98,0,0.0,0,OK
+S04,Normal,1,3000,59.98,59.98,0,0.0,0,OK
+S05,Normal,1,3000,59.98,59.98,0,0.0,0,OK
+S01,After walking,1,3000,59.98,59.98,0,0.0,0,OK
+S02,After walking,1,3000,59.98,59.98,0,0.0,0,OK
+S03,After walking,1,3000,59.98,59.98,0,0.0,0,OK
+S04,After walking,1,3000,59.98,59.98,0,0.0,0,OK
+S05,After walking,1,3000,59.98,59.98,0,0.0,0,OK
+S01,After Running,1,3000,59.98,59.98,0,0.0,0,OK
+S02,After Running,1,3000,59.98,59.98,0,0.0,0,OK
+S03,After Running,1,3000,59.98,59.98,0,0.0,0,OK
+S04,After Running,1,3000,59.98,59.98,0,0.0,0,OK
+S05,After Running,1,3000,59.98,59.98,0,0.0,0,OK

@@ -1,0 +1,566 @@
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>session_idx</th>
+      <th>subject_id</th>
+      <th>condition</th>
+      <th>trial</th>
+      <th>system_hr_td_bpm</th>
+      <th>system_hr_psd_bpm</th>
+      <th>ref_hr_bpm</th>
+      <th>sc_pct</th>
+      <th>agree_frames</th>
+      <th>valid_frames</th>
+      <th>std_width_bpm</th>
+      <th>std_width_hz</th>
+      <th>beat_count</th>
+      <th>system_quality</th>
+      <th>ref_quality</th>
+      <th>samples_50hz</th>
+      <th>system_quality_3</th>
+      <th>system_quality_binary</th>
+      <th>ref_quality_3</th>
+      <th>ref_quality_binary</th>
+      <th>ref_quality_source</th>
+      <th>hr_td_zone_clinical</th>
+      <th>hr_psd_zone_clinical</th>
+      <th>ref_hr_zone_clinical</th>
+      <th>hr_td_zone_physio</th>
+      <th>hr_psd_zone_physio</th>
+      <th>ref_hr_zone_physio</th>
+      <th>hr_td_signed_error</th>
+      <th>hr_td_abs_error</th>
+      <th>hr_psd_signed_error</th>
+      <th>hr_psd_abs_error</th>
+      <th>hr_domain_signed_error</th>
+      <th>hr_domain_abs_error</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>S01</td>
+      <td>Normal</td>
+      <td>1</td>
+      <td>74.9158</td>
+      <td>67.0898</td>
+      <td>70.0000</td>
+      <td>100.0000</td>
+      <td>5</td>
+      <td>5</td>
+      <td>0.3879</td>
+      <td>0.0065</td>
+      <td>77</td>
+      <td>SANGAT BAIK</td>
+      <td></td>
+      <td>3000</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>CUKUP BAIK</td>
+      <td>LAYAK</td>
+      <td>Derived (IEC HR Error)</td>
+      <td>Normokardia (60-100)</td>
+      <td>Normokardia (60-100)</td>
+      <td>Normokardia (60-100)</td>
+      <td>&lt;75 BPM</td>
+      <td>&lt;75 BPM</td>
+      <td>&lt;75 BPM</td>
+      <td>4.9158</td>
+      <td>4.9158</td>
+      <td>-2.9102</td>
+      <td>2.9102</td>
+      <td>-7.8260</td>
+      <td>7.8260</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>S02</td>
+      <td>Normal</td>
+      <td>1</td>
+      <td>108.2476</td>
+      <td>103.7109</td>
+      <td>108.0000</td>
+      <td>80.0000</td>
+      <td>4</td>
+      <td>5</td>
+      <td>2.1699</td>
+      <td>0.0362</td>
+      <td>103</td>
+      <td>SANGAT BAIK</td>
+      <td></td>
+      <td>3000</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>Derived (IEC HR Error)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>90-110 BPM</td>
+      <td>90-110 BPM</td>
+      <td>90-110 BPM</td>
+      <td>0.2476</td>
+      <td>0.2476</td>
+      <td>-4.2891</td>
+      <td>4.2891</td>
+      <td>-4.5367</td>
+      <td>4.5367</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>S03</td>
+      <td>Normal</td>
+      <td>1</td>
+      <td>79.8229</td>
+      <td>78.5156</td>
+      <td>81.0000</td>
+      <td>100.0000</td>
+      <td>5</td>
+      <td>5</td>
+      <td>0.9201</td>
+      <td>0.0153</td>
+      <td>80</td>
+      <td>SANGAT BAIK</td>
+      <td></td>
+      <td>3000</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>Derived (IEC HR Error)</td>
+      <td>Normokardia (60-100)</td>
+      <td>Normokardia (60-100)</td>
+      <td>Normokardia (60-100)</td>
+      <td>75-90 BPM</td>
+      <td>75-90 BPM</td>
+      <td>75-90 BPM</td>
+      <td>-1.1771</td>
+      <td>1.1771</td>
+      <td>-2.4844</td>
+      <td>2.4844</td>
+      <td>-1.3073</td>
+      <td>1.3073</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>S04</td>
+      <td>Normal</td>
+      <td>1</td>
+      <td>89.1002</td>
+      <td>87.3047</td>
+      <td>89.0000</td>
+      <td>100.0000</td>
+      <td>5</td>
+      <td>5</td>
+      <td>0.8837</td>
+      <td>0.0147</td>
+      <td>86</td>
+      <td>SANGAT BAIK</td>
+      <td></td>
+      <td>3000</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>Derived (IEC HR Error)</td>
+      <td>Normokardia (60-100)</td>
+      <td>Normokardia (60-100)</td>
+      <td>Normokardia (60-100)</td>
+      <td>75-90 BPM</td>
+      <td>75-90 BPM</td>
+      <td>75-90 BPM</td>
+      <td>0.1002</td>
+      <td>0.1002</td>
+      <td>-1.6953</td>
+      <td>1.6953</td>
+      <td>-1.7955</td>
+      <td>1.7955</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>S05</td>
+      <td>Normal</td>
+      <td>1</td>
+      <td>82.9611</td>
+      <td>88.7695</td>
+      <td>82.0000</td>
+      <td>100.0000</td>
+      <td>5</td>
+      <td>5</td>
+      <td>1.6661</td>
+      <td>0.0278</td>
+      <td>89</td>
+      <td>SANGAT BAIK</td>
+      <td></td>
+      <td>3000</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>Derived (IEC HR Error)</td>
+      <td>Normokardia (60-100)</td>
+      <td>Normokardia (60-100)</td>
+      <td>Normokardia (60-100)</td>
+      <td>75-90 BPM</td>
+      <td>75-90 BPM</td>
+      <td>75-90 BPM</td>
+      <td>0.9611</td>
+      <td>0.9611</td>
+      <td>6.7695</td>
+      <td>6.7695</td>
+      <td>5.8084</td>
+      <td>5.8084</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>S01</td>
+      <td>After walking</td>
+      <td>1</td>
+      <td>72.3978</td>
+      <td>75.5859</td>
+      <td>73.0000</td>
+      <td>100.0000</td>
+      <td>5</td>
+      <td>5</td>
+      <td>1.9121</td>
+      <td>0.0319</td>
+      <td>78</td>
+      <td>SANGAT BAIK</td>
+      <td></td>
+      <td>3000</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>Derived (IEC HR Error)</td>
+      <td>Normokardia (60-100)</td>
+      <td>Normokardia (60-100)</td>
+      <td>Normokardia (60-100)</td>
+      <td>&lt;75 BPM</td>
+      <td>75-90 BPM</td>
+      <td>&lt;75 BPM</td>
+      <td>-0.6022</td>
+      <td>0.6022</td>
+      <td>2.5859</td>
+      <td>2.5859</td>
+      <td>3.1881</td>
+      <td>3.1881</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>S02</td>
+      <td>After walking</td>
+      <td>1</td>
+      <td>106.7077</td>
+      <td>107.2266</td>
+      <td>108.0000</td>
+      <td>100.0000</td>
+      <td>5</td>
+      <td>5</td>
+      <td>0.5737</td>
+      <td>0.0096</td>
+      <td>107</td>
+      <td>SANGAT BAIK</td>
+      <td></td>
+      <td>3000</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>Derived (IEC HR Error)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>90-110 BPM</td>
+      <td>90-110 BPM</td>
+      <td>90-110 BPM</td>
+      <td>-1.2923</td>
+      <td>1.2923</td>
+      <td>-0.7734</td>
+      <td>0.7734</td>
+      <td>0.5189</td>
+      <td>0.5189</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>S03</td>
+      <td>After walking</td>
+      <td>1</td>
+      <td>77.9819</td>
+      <td>78.2227</td>
+      <td>78.0000</td>
+      <td>100.0000</td>
+      <td>5</td>
+      <td>5</td>
+      <td>1.0010</td>
+      <td>0.0167</td>
+      <td>79</td>
+      <td>SANGAT BAIK</td>
+      <td></td>
+      <td>3000</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>Derived (IEC HR Error)</td>
+      <td>Normokardia (60-100)</td>
+      <td>Normokardia (60-100)</td>
+      <td>Normokardia (60-100)</td>
+      <td>75-90 BPM</td>
+      <td>75-90 BPM</td>
+      <td>75-90 BPM</td>
+      <td>-0.0181</td>
+      <td>0.0181</td>
+      <td>0.2227</td>
+      <td>0.2227</td>
+      <td>0.2408</td>
+      <td>0.2408</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>S04</td>
+      <td>After walking</td>
+      <td>1</td>
+      <td>83.2562</td>
+      <td>85.8398</td>
+      <td>83.0000</td>
+      <td>100.0000</td>
+      <td>5</td>
+      <td>5</td>
+      <td>3.2400</td>
+      <td>0.0540</td>
+      <td>88</td>
+      <td>SANGAT BAIK</td>
+      <td></td>
+      <td>3000</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>Derived (IEC HR Error)</td>
+      <td>Normokardia (60-100)</td>
+      <td>Normokardia (60-100)</td>
+      <td>Normokardia (60-100)</td>
+      <td>75-90 BPM</td>
+      <td>75-90 BPM</td>
+      <td>75-90 BPM</td>
+      <td>0.2562</td>
+      <td>0.2562</td>
+      <td>2.8398</td>
+      <td>2.8398</td>
+      <td>2.5836</td>
+      <td>2.5836</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>S05</td>
+      <td>After walking</td>
+      <td>1</td>
+      <td>88.1534</td>
+      <td>86.7188</td>
+      <td>87.0000</td>
+      <td>100.0000</td>
+      <td>5</td>
+      <td>5</td>
+      <td>1.9887</td>
+      <td>0.0331</td>
+      <td>87</td>
+      <td>SANGAT BAIK</td>
+      <td></td>
+      <td>3000</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>Derived (IEC HR Error)</td>
+      <td>Normokardia (60-100)</td>
+      <td>Normokardia (60-100)</td>
+      <td>Normokardia (60-100)</td>
+      <td>75-90 BPM</td>
+      <td>75-90 BPM</td>
+      <td>75-90 BPM</td>
+      <td>1.1534</td>
+      <td>1.1534</td>
+      <td>-0.2812</td>
+      <td>0.2812</td>
+      <td>-1.4346</td>
+      <td>1.4346</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>S01</td>
+      <td>After Running</td>
+      <td>1</td>
+      <td>135.1951</td>
+      <td>144.7266</td>
+      <td>134.0000</td>
+      <td>100.0000</td>
+      <td>5</td>
+      <td>5</td>
+      <td>0.9711</td>
+      <td>0.0162</td>
+      <td>135</td>
+      <td>SANGAT BAIK</td>
+      <td></td>
+      <td>3000</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>Derived (IEC HR Error)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>&gt;110 BPM</td>
+      <td>&gt;110 BPM</td>
+      <td>&gt;110 BPM</td>
+      <td>1.1951</td>
+      <td>1.1951</td>
+      <td>10.7266</td>
+      <td>10.7266</td>
+      <td>9.5315</td>
+      <td>9.5315</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>S02</td>
+      <td>After Running</td>
+      <td>1</td>
+      <td>126.7032</td>
+      <td>128.9062</td>
+      <td>120.0000</td>
+      <td>100.0000</td>
+      <td>5</td>
+      <td>5</td>
+      <td>0.9213</td>
+      <td>0.0154</td>
+      <td>129</td>
+      <td>SANGAT BAIK</td>
+      <td></td>
+      <td>3000</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>KURANG OPTIMAL</td>
+      <td>LAYAK</td>
+      <td>Derived (IEC HR Error)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>&gt;110 BPM</td>
+      <td>&gt;110 BPM</td>
+      <td>&gt;110 BPM</td>
+      <td>6.7032</td>
+      <td>6.7032</td>
+      <td>8.9062</td>
+      <td>8.9062</td>
+      <td>2.2030</td>
+      <td>2.2030</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>S03</td>
+      <td>After Running</td>
+      <td>1</td>
+      <td>122.4344</td>
+      <td>130.9570</td>
+      <td>125.0000</td>
+      <td>100.0000</td>
+      <td>5</td>
+      <td>5</td>
+      <td>2.1070</td>
+      <td>0.0351</td>
+      <td>128</td>
+      <td>SANGAT BAIK</td>
+      <td></td>
+      <td>3000</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>Derived (IEC HR Error)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>&gt;110 BPM</td>
+      <td>&gt;110 BPM</td>
+      <td>&gt;110 BPM</td>
+      <td>-2.5656</td>
+      <td>2.5656</td>
+      <td>5.9570</td>
+      <td>5.9570</td>
+      <td>8.5226</td>
+      <td>8.5226</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>S04</td>
+      <td>After Running</td>
+      <td>1</td>
+      <td>134.6403</td>
+      <td>132.7148</td>
+      <td>125.0000</td>
+      <td>20.0000</td>
+      <td>1</td>
+      <td>5</td>
+      <td>3.5198</td>
+      <td>0.0587</td>
+      <td>107</td>
+      <td>KURANG OPTIMAL</td>
+      <td></td>
+      <td>3000</td>
+      <td>KURANG OPTIMAL</td>
+      <td>TIDAK LAYAK</td>
+      <td>KURANG OPTIMAL</td>
+      <td>LAYAK</td>
+      <td>Derived (IEC HR Error)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>&gt;110 BPM</td>
+      <td>&gt;110 BPM</td>
+      <td>&gt;110 BPM</td>
+      <td>9.6403</td>
+      <td>9.6403</td>
+      <td>7.7148</td>
+      <td>7.7148</td>
+      <td>-1.9255</td>
+      <td>1.9255</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>S05</td>
+      <td>After Running</td>
+      <td>1</td>
+      <td>117.7457</td>
+      <td>129.4922</td>
+      <td>117.0000</td>
+      <td>100.0000</td>
+      <td>5</td>
+      <td>5</td>
+      <td>3.3535</td>
+      <td>0.0559</td>
+      <td>127</td>
+      <td>SANGAT BAIK</td>
+      <td></td>
+      <td>3000</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>SANGAT BAIK</td>
+      <td>LAYAK</td>
+      <td>Derived (IEC HR Error)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>Takikardia (&gt;100)</td>
+      <td>&gt;110 BPM</td>
+      <td>&gt;110 BPM</td>
+      <td>&gt;110 BPM</td>
+      <td>0.7457</td>
+      <td>0.7457</td>
+      <td>12.4922</td>
+      <td>12.4922</td>
+      <td>11.7465</td>
+      <td>11.7465</td>
+    </tr>
+  </tbody>
+</table>

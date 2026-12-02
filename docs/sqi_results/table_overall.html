@@ -1,0 +1,146 @@
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>parameter</th>
+      <th>short_name</th>
+      <th>unit</th>
+      <th>pipeline</th>
+      <th>method</th>
+      <th>trials_N</th>
+      <th>system_mean</th>
+      <th>system_sd</th>
+      <th>ref_mean</th>
+      <th>ref_sd</th>
+      <th>MAE</th>
+      <th>RMSE</th>
+      <th>sd_of_error</th>
+      <th>bias_mean_error</th>
+      <th>loa_95_lower</th>
+      <th>loa_95_upper</th>
+      <th>min_abs_error</th>
+      <th>max_abs_error</th>
+      <th>pearson_r</th>
+      <th>r_squared</th>
+      <th>pearson_p</th>
+      <th>spearman_rho</th>
+      <th>spearman_p</th>
+      <th>cohen_kappa_physio</th>
+      <th>weighted_kappa_quad</th>
+      <th>cohen_kappa_clinical</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Heart Rate Time-Domain (HR_TD vs Ref)</td>
+      <td>HR_TD vs Ref HR</td>
+      <td>BPM</td>
+      <td>50 Hz (LPF 10 Hz @ 400 Hz + Decimation x8)</td>
+      <td>Peak Detection + 40-Beat MAD Outlier + Mean-40</td>
+      <td>15</td>
+      <td>100.0176</td>
+      <td>22.6712</td>
+      <td>98.6667</td>
+      <td>21.6685</td>
+      <td>2.1049</td>
+      <td>3.4294</td>
+      <td>3.2627</td>
+      <td>1.3509</td>
+      <td>-5.0441</td>
+      <td>7.7458</td>
+      <td>0.0181</td>
+      <td>9.6403</td>
+      <td>0.9902</td>
+      <td>0.9805</td>
+      <td>0.0000</td>
+      <td>0.9893</td>
+      <td>0.0000</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+      <td>1.0000</td>
+    </tr>
+    <tr>
+      <td>Heart Rate Frequency-Domain (HR_PSD vs Ref)</td>
+      <td>HR_PSD vs Ref HR</td>
+      <td>BPM</td>
+      <td>50 Hz (30s Window, 7.5s Hop, 5 Frames)</td>
+      <td>Hamming + 2048-pt FFT Modified Periodogram</td>
+      <td>15</td>
+      <td>101.7187</td>
+      <td>25.4042</td>
+      <td>98.6667</td>
+      <td>21.6685</td>
+      <td>4.7099</td>
+      <td>6.0147</td>
+      <td>5.3648</td>
+      <td>3.0521</td>
+      <td>-7.4628</td>
+      <td>13.5670</td>
+      <td>0.2227</td>
+      <td>12.4922</td>
+      <td>0.9865</td>
+      <td>0.9733</td>
+      <td>0.0000</td>
+      <td>0.9732</td>
+      <td>0.0000</td>
+      <td>0.9013</td>
+      <td>0.9691</td>
+      <td>1.0000</td>
+    </tr>
+    <tr>
+      <td>Internal Cross-Domain Agreement (HR_PSD vs HR_TD)</td>
+      <td>HR_PSD vs HR_TD</td>
+      <td>BPM</td>
+      <td>50 Hz Dual-Domain SQM Verification</td>
+      <td>Frequency PSD Mean vs Time-Domain Mean-40</td>
+      <td>15</td>
+      <td>101.7187</td>
+      <td>25.4042</td>
+      <td>100.0176</td>
+      <td>22.6712</td>
+      <td>4.2113</td>
+      <td>5.4757</td>
+      <td>5.3874</td>
+      <td>1.7012</td>
+      <td>-8.8581</td>
+      <td>12.2605</td>
+      <td>0.2408</td>
+      <td>11.7465</td>
+      <td>0.9813</td>
+      <td>0.9629</td>
+      <td>0.0000</td>
+      <td>0.9607</td>
+      <td>0.0000</td>
+      <td>0.9013</td>
+      <td>0.9691</td>
+      <td>1.0000</td>
+    </tr>
+    <tr>
+      <td>Frame-by-Frame PSD vs Time-Domain HR (All 30s Windows)</td>
+      <td>Frame PSD vs TD</td>
+      <td>BPM</td>
+      <td>50 Hz Sliding Window (30s Window, 7.5s Hop)</td>
+      <td>Per-Frame PSD Peak vs Interpolated TD HR</td>
+      <td>75</td>
+      <td>101.7187</td>
+      <td>25.5304</td>
+      <td>101.8920</td>
+      <td>23.3509</td>
+      <td>3.1675</td>
+      <td>5.9365</td>
+      <td>5.9739</td>
+      <td>-0.1732</td>
+      <td>-11.8821</td>
+      <td>11.5357</td>
+      <td>0.1810</td>
+      <td>26.9720</td>
+      <td>0.9741</td>
+      <td>0.9488</td>
+      <td>0.0000</td>
+      <td>0.9753</td>
+      <td>0.0000</td>
+      <td>0.9038</td>
+      <td>0.9683</td>
+      <td>0.9462</td>
+    </tr>
+  </tbody>
+</table>
